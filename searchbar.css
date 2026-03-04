@@ -1,0 +1,64 @@
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f1f1f1;
+}
+
+form{
+
+    display: flex;
+    background-color: white;
+    padding: 5px;
+    border-radius: 25px; /* Rounded edges */
+    align-items: center;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    
+
+}
+
+.search-icon-button{
+    width: 24px;
+
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 25px; /* Ensures uniform radius */
+    transition: background 0.3s
+}
+.search-bar{
+    height: 20px;
+    width: 490px;
+    padding: 5px 10px;
+    font-size: 16px;
+    border: none;
+    outline: none;
+    flex-grow: 1;
+}
+button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 50%;
+    transition: background 0.3s ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Icons inside buttons */
+button img {
+    width: 24px;
+    height: 24px;
+}
+
+/* Hover effect */
+button:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}

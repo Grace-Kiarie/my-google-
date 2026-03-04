@@ -1,0 +1,152 @@
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f8f9fa;
+}
+
+/* Icon Container (Top Icons) */
+.icon-container {
+    width: 100%;
+    display: flex;
+    justify-content: left;
+    background-color: #ddd;
+    padding: 10px;
+    height: 45px;
+    padding-top: 0%;
+    margin-top: 0px;
+}
+
+.icon-container ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    padding: 0;
+    margin: 0;
+    align-items: bottom;
+}
+
+.icon-container li {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.icon-container img {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
+}
+
+.icon-container img:hover {
+    transform: scale(1.1);
+}
+
+/* Navigation Links */
+.icon-link {
+    width: 100%;
+    display: flex;
+margin-bottom: 120px;
+    justify-content: flex-end;
+    padding: 10px 20px;
+}
+
+.icon-link ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+}
+
+.icon-link li {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.icon-link img {
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+}
+
+.icon-link a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: color 0.3s ease-in-out;
+}
+
+.icon-link a:hover {
+    color: blue;
+}
+
+/* Google Logo */
+h1 {
+    font-size: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    margin-bottom: 20px;
+    color:  rgb(93, 145, 243);;
+}
+
+/* Search Bar Container */
+form {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    padding: 5px;
+    border-radius: 25px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    width: 450px;
+}
+
+/* Search Input */
+.search-bar {
+    flex-grow: 1;
+    border: none;
+    outline: none;
+    padding: 10px;
+    font-size: 16px;
+}
+
+/* Search Buttons */
+.search-btn, .voice-btn, .image-search-btn {
+    height: 40px;
+    width: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: background 0.3s;
+}
+
+.search-btn img, .voice-btn img, .image-search-btn img {
+    width: 20px;
+    height: 20px;
+}
+
+.search-btn:hover, .voice-btn:hover, .image-search-btn:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+/* Footer */
+footer {
+    margin-top: auto;
+    padding: 20px 0;
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+}
